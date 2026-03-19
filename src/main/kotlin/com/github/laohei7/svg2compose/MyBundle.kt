@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.laohei7.svg2compose
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
